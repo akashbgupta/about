@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akash Gupta - Finance, Strategy & Creative Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for minimalist/finance light colors and thin font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'background': '#F9FAFB', // Light off-white background
+                        'surface': '#FFFFFF',    // Pure white for cards
+                        'accent': '#3B82F6',     // Corporate Blue Accent
+                        'text-dark': '#1F2937',  // Deep dark text
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for professional and minimalist aesthetic */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F9FAFB; /* Light background */
+        }
+        .section-heading {
+            border-bottom: 2px solid #3B82F6; /* Minimalist bottom border accent */
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            color: #1F2937; /* Ensure heading is dark */
+        }
+        .card-shadow {
+            /* Subtle shadow for depth on light background */
+            box-shadow: 0 4px 10px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+        }
+        .nav-link.active {
+            border-bottom: 2px solid #3B82F6;
+            color: #3B82F6;
+        }
+        .book-link {
+            cursor: pointer;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div class="min-h-screen p-4 md:p-8 lg:p-12 text-text-dark">
+        <div class="max-w-6xl mx-auto">
+
+            <!-- Header Section (Name, Title, and CV Download) -->
+            <header class="text-center py-10 bg-surface rounded-xl card-shadow mb-12 border-t-4 border-accent">
+                
+                <!-- Professional Headshot Placeholder -->
+                <img src="https://placehold.co/120x120/E5E7EB/9CA3AF?text=Your+Photo" 
+                     alt="Professional Headshot of Akash Gupta" 
+                     class="mx-auto rounded-full w-32 h-32 mb-6 border-4 border-accent object-cover">
+
+                <h1 class="text-5xl font-light tracking-tight text-accent sm:text-6xl">
+                    AKASH GUPTA
+                </h1>
+                <p class="mt-4 text-2xl font-normal text-text-dark">
+                    Securitized Products Research Associate | CLO/RMBS Strategist
+                </p>
+
+                <!-- Navigation Links - NEW ORDER -->
+                <nav class="mt-8">
+                    <div class="flex flex-wrap justify-center items-center space-x-3 sm:space-x-6 text-lg font-normal">
+                        <a href="#" data-page="home" class="nav-link text-text-dark hover:text-accent p-1 transition-colors active">Home</a>
+                        <a href="#" data-page="finance" class="nav-link text-text-dark hover:text-accent p-1 transition-colors">Finance</a>
+                        <a href="#" data-page="engineering" class="nav-link text-text-dark hover:text-accent p-1 transition-colors">Engineering</a>
+                        <a href="#" data-page="creative" class="nav-link text-text-dark hover:text-accent p-1 transition-colors">Music & Languages</a>
+                        <a href="#" data-page="books" class="nav-link text-text-dark hover:text-accent p-1 transition-colors">Books and Readings</a>
+                        <a href="#" data-page="thoughts" class="nav-link text-text-dark hover:text-accent p-1 transition-colors">Thoughts</a>
+                        <a href="#" data-page="upsc" class="nav-link text-text-dark hover:text-accent p-1 transition-colors">UPSC Case Study</a>
+                        <!-- New prominent CV Download Button -->
+                        <a href="[LINK_TO_YOUR_CV_PDF]" target="_blank" class="bg-accent text-white py-2 px-4 rounded-lg hover:bg-blue-600 transition-colors shadow-md font-normal text-sm ml-4">
+                            Download CV
+                        </a>
+                    </div>
+                </nav>
+            </header>
+
+            <!-- ------------------------------------------------------------------ -->
+            <!-- CONTENT PAGES (All content in one file, toggled by JavaScript) -->
+            <!-- ------------------------------------------------------------------ -->
+
+            <!-- 1. HOME PAGE (New Default) -->
+            <div data-page-content="home" class="content-page">
+                <section class="mb-12 p-8 bg-surface rounded-xl card-shadow">
+                    <h2 class="section-heading text-3xl font-light text-text-dark">
+                        Analytic Depth, Creative Drive
+                    </h2>
+                    <div class="space-y-4 text-gray-700 font-light text-lg leading-relaxed">
+                        <p>
+                            I am an analytical strategist operating at the intersection of **Finance, Economics, and Quantitative Engineering**. As a **Securitized Products Research Associate at Bank of America**, I apply rigorous modeling and analysis to **CLO/RMBS strategy**, risk management, and market insights.
+                        </p>
+                        <p>
+                            My foundation—a **Master's in Quantitative Economics & Finance** (Columbia) and a **B.Tech in Civil Engineering** (IIT Bombay)—empowers me to tackle complex problems using data, Python (ML), and in-depth valuation techniques (LBO, DCF).
+                        </p>
+                        <p>
+                            This site is designed to showcase the full spectrum of my background, from high finance and strategy to the structured discipline of my engineering and UPSC training, balanced by my passion for music and literature.
+                        </p>
+                    </div>
+                    
+                    <h3 class="text-2xl font-light mt-8 text-accent">Quick Links</h3>
+                    <div class="mt-4 flex flex-wrap gap-4">
+                        <a href="#" data-page="finance" class="nav-link text-white bg-accent hover:bg-blue-600 py-2 px-4 rounded-md transition-colors text-sm">View Finance Expertise</a>
+                        <a href="#" data-page="upsc" class="nav-link text-accent border border-accent hover:bg-gray-100 py-2 px-4 rounded-md transition-colors text-sm">Read UPSC Case Study</a>
+                        <a href="#" data-page="creative" class="nav-link text-accent border border-accent hover:bg-gray-100 py-2 px-4 rounded-md transition-colors text-sm">Explore Music & Languages</a>
+                    </div>
+                </section>
+            </div>
+
+            <!-- 2. FINANCE PAGE -->
+            <div data-page-content="finance" class="content-page hidden">
+                <section class="mb-12">
+                    <h2 class="section-heading text-3xl font-light text-text-dark p-4">
+                        Finance: CLO/RMBS Strategy & Quantitative Analysis
+                    </h2>
+                    <div class="grid lg:grid-cols-3 gap-8">
+                        
+                        <!-- Core Expertise & Certifications -->
+                        <div class="lg:col-span-1 p-8 bg-surface rounded-xl card-shadow">
+                            <h3 class="text-2xl font-light mb-4 text-accent">Key Expertise</h3>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700 font-light ml-4">
+                                <li>**CLO/RMBS Strategy** & Securitized Products Research</li>
+                                <li>Python (ML), SQL, Intex Automation</li>
+                                <li>LBO, DCF Modeling, and Valuation</li>
+                                <li>Quantitative Economics & Financial Econometrics</li>
+                                <li>FINRA-SIE, Series 7, Series 63 Certified</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- BofA Experience -->
+                        <div class="lg:col-span-2 p-8 bg-surface rounded-xl card-shadow">
+                            <h3 class="text-2xl font-normal mb-2 text-text-dark">Bank of America Merril Lynch</h3>
+                            <p class="text-accent text-lg font-normal">Securitized Products Research Associate - CLO/RMBS Strategist</p>
+                            <p class="text-sm text-gray-500 mb-4">New York, USA | 2024 - Now</p>
+                            <ul class="list-disc list-inside space-y-3 text-gray-700 font-light ml-4">
+                                <li>Lead contributor to **CLO & RMBS Weekly**; published over **100 reports** covering leveraged loans, private credit, and portfolio risk.</li>
+                                <li>Built & automated analytics using **Intex, SQL, and Python (ML)** to enhance portfolio monitoring, risk assessment, and relative value analysis.</li>
+                            </ul>
+                            
+                            <h3 class="text-xl font-normal mt-6 mb-2 text-text-dark">Selected Projects</h3>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700 font-light ml-4">
+                                <li>**Buyout Valuation:** Built comprehensive LBO model (debt schedules, DCF, comps).</li>
+                                <li>**Deal Recommendation (M&A):** Developed CEO-level recommendation incorporating merger consequences and fairness opinion analysis.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- 3. ENGINEERING PAGE -->
+            <div data-page-content="engineering" class="content-page hidden">
+                <section class="mb-12 p-8 bg-surface rounded-xl card-shadow">
+                    <h2 class="section-heading text-3xl font-light text-text-dark">
+                        Engineering Foundation: The Quantitative Mindset
+                    </h2>
+                    <div class="space-y-4 text-gray-700 font-light text-lg leading-relaxed">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <p class="font-normal text-text-dark">B.Tech Civil Engineering</p>
+                                <p class="text-sm">IIT Bombay, Mumbai, India | 2015-2019</p>
+                                <p class="text-xs mt-1 italic text-gray-500">Ranked Top 10 among 118 undergraduates.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="mt-6">
+                        My background in Civil Engineering from **IIT Bombay** provides a foundational, quantitative lens through which I approach financial structuring. Engineering is inherently about **modeling, optimization, and risk mitigation**—principles that are directly transferrable to CLO and RMBS analysis.
+                    </p>
+                    <h3 class="text-2xl font-light mt-8 mb-4 text-accent">Skills Developed</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 font-light ml-4">
+                        <li>**Structured Modeling:** Ability to design, build, and test robust quantitative systems.</li>
+                        <li>**Risk Assessment:** Understanding of material science and structural integrity, translating to rigorous financial stress-testing.</li>
+                        <li>**Optimization:** Applying efficiency principles from resource management to capital allocation and portfolio construction.</li>
+                        <li>**Technical Proficiency:** Extensive experience with MATLAB, STATA, and foundational data analysis techniques.</li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- 4. MUSIC & LANGUAGES PAGE -->
+            <div data-page-content="creative" class="content-page hidden">
+                <section class="mb-12 p-8 bg-surface rounded-xl card-shadow">
+                    <h2 class="section-heading text-3xl font-light text-text-dark">
+                        Creative Pursuits: Music & Languages
+                    </h2>
+                    
+                    <p class="text-gray-700 font-light mb-6 text-lg leading-relaxed">
+                        Balancing quantitative finance with creative pursuits allows for unique perspectives and problem-solving. I am a passionate musician (Singing & Guitar) and was part of a College Rock Band at IIT Bombay. My curiosity extends to the structure and flow of languages.
+                    </p>
+                    
+                    <h3 class="text-2xl font-light mb-4 text-accent">Music & Video Content</h3>
+                    <!-- Music Video Links (Responsive Grid) -->
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Video 1 -->
+                        <div class="bg-gray-50 p-4 rounded-lg hover:ring-2 ring-accent transition-all card-shadow">
+                            <h4 class="font-normal text-text-dark mb-2">Video Title 1 (Original Song/Performance)</h4>
+                            <p class="text-sm text-gray-500 mb-3">Genre: [Pop/Rock/Acoustic]</p>
+                            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="block text-center py-2 px-4 bg-accent text-white font-normal rounded-md hover:bg-blue-600 transition-colors">
+                                Watch on YouTube
+                            </a>
+                        </div>
+                        
+                        <!-- Video 2 -->
+                        <div class="bg-gray-50 p-4 rounded-lg hover:ring-2 ring-accent transition-all card-shadow">
+                            <h4 class="font-normal text-text-dark mb-2">Video Title 2 (Cover Performance/Video)</h4>
+                            <p class="text-sm text-gray-500 mb-3">Genre: [Rock/Classical]</p>
+                            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="block text-center py-2 px-4 bg-accent text-white font-normal rounded-md hover:bg-blue-600 transition-colors">
+                                Watch on YouTube
+                            </a>
+                        </div>
+
+                        <!-- Video 3 -->
+                        <div class="bg-gray-50 p-4 rounded-lg hover:ring-2 ring-accent transition-all card-shadow">
+                            <h4 class="font-normal text-text-dark mb-2">Video Title 3 (Creative Project)</h4>
+                            <p class="text-sm text-gray-500 mb-3">Insights into my creative process.</p>
+                            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="block text-center py-2 px-4 bg-accent text-white font-normal rounded-md hover:bg-blue-600 transition-colors">
+                                Watch on YouTube
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h3 class="text-2xl font-light mb-4 text-accent">Languages</h3>
+                        <p class="text-gray-700 font-light">
+                            I am keenly interested in languages, specifically learning the scripts for **Hebrew, Arabic, and Russian**. The intricate logic and structure of language systems reflect the complex systems found in finance and engineering.
+                        </p>
+                    </div>
+                </section>
+            </div>
+            
+            <!-- 5. BOOKS AND READINGS PAGE (Modified for Deep Linking) -->
+            <div data-page-content="books" class="content-page hidden">
+                
+                <!-- Book List View -->
+                <section id="book-list-view" class="mb-12 p-8 bg-surface rounded-xl card-shadow book-view-section">
+                    <h2 class="section-heading text-3xl font-light text-text-dark">
+                        Books and Readings
+                    </h2>
+                    <p class="text-gray-700 font-light mb-6 text-lg leading-relaxed">
+                        A curated selection of books that have shaped my understanding of economics, finance, technology, and philosophy. Click a title for my detailed synopsis and reflections.
+                    </p>
+                    <div class="space-y-6">
+                        <!-- Book Entry 1: Crashed by Adam Tooze (Clickable Link) -->
+                        <div class="border-l-4 border-accent pl-4 cursor-pointer hover:bg-gray-50 transition-colors p-2 -ml-2 rounded-md" onclick="showBookDetail('crashed')">
+                            <h3 class="text-xl font-normal text-text-dark book-link">Crashed: How a Decade of Financial Crises Changed the World</h3>
+                            <p class="text-sm text-gray-500 italic">Author: Adam Tooze | Focus: Geopolitics, Financial History</p>
+                            <p class="text-gray-700 font-light mt-1 text-sm">
+                                **Synopsis:** The definitive account of the 2008 financial crisis's global fallout and the European debt crisis. (Click for lessons learned and reflection)
+                            </p>
+                        </div>
+                        
+                        <!-- Example Book Entry 2 (Static) -->
+                        <div class="border-l-4 border-accent pl-4">
+                            <h3 class="text-xl font-normal text-text-dark">Book Title Example 2: The Structure of Scientific Revolutions</h3>
+                            <p class="text-sm text-gray-500 italic">Author: Thomas S. Kuhn | Focus: Philosophy of Science, Paradigm Shifts</p>
+                            <p class="text-gray-700 font-light mt-1">
+                                **Reflection:** A look at how dominant models and frameworks, whether in science or finance (e.g., modern portfolio theory), eventually face disruptive shifts.
+                            </p>
+                        </div>
+                        <p class="text-sm text-gray-500 mt-4">
+                            *Add more book entries here and define their respective detail sections below.*
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Book Detail Sub-Page: Crashed by Adam Tooze -->
+                <section id="book-crashed-view" class="mb-12 p-8 bg-surface rounded-xl card-shadow book-view-section hidden">
+                    <button onclick="showBookDetail('list')" class="text-accent hover:underline mb-4 font-normal flex items-center">
+                        <span class="mr-2">&larr;</span> Back to Reading List
+                    </button>
+                    <h2 class="section-heading text-3xl font-light text-text-dark">
+                        Crashed by Adam Tooze: Geopolitics & Systemic Risk
+                    </h2>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="md:col-span-2">
+                            <h3 class="text-2xl font-light mb-3 text-accent">Key Takeaways for Finance</h3>
+                            <ul class="list-disc list-inside space-y-3 text-gray-700 font-light ml-4">
+                                <li>**Interconnectedness:** Learned how US financial structures and European banking systems were inextricably linked, demonstrating the need for global, not just local, risk models in CLOs.</li>
+                                <li>**Sovereign Risk:** The realization that sovereign debt and bank debt are often one and the same, providing crucial context for macro strategies in securitized products.</li>
+                                <li>**Political Economy:** The book highlighted how political decisions (like those by the Fed/ECB) are the ultimate backstop, shaping the boundaries of quantitative risk assessment.</li>
+                            </ul>
+                        </div>
+                        <div class="md:col-span-1">
+                             <h3 class="text-2xl font-light mb-3 text-accent">Personal Reflection</h3>
+                             <p class="text-gray-700 font-light italic text-sm">
+                                "Running into Adam Tooze last year was a memorable moment. His work profoundly expanded my view of financial crisis management beyond pure economics into the realm of political strategy and history."
+                             </p>
+                             <!-- Image Placeholder -->
+                            <img src="https://placehold.co/300x200/F0F4FF/60A5FA?text=Photo+with+Adam+Tooze" 
+                                 alt="Photo of Akash Gupta with Adam Tooze" 
+                                 class="mt-4 rounded-lg w-full object-cover border border-gray-200">
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- 6. THOUGHTS PAGE (Blog/Reflections) -->
+            <div data-page-content="thoughts" class="content-page hidden">
+                <section class="mb-12 p-8 bg-surface rounded-xl card-shadow">
+                    <h2 class="section-heading text-3xl font-light text-text-dark">
+                        Thoughts & Reflections
+                    </h2>
+                    <p class="text-gray-700 font-light mb-6 text-lg leading-relaxed">
+                        A space for personal essays, market commentary, or reflections on the intersection of economics, culture, and technology.
+                    </p>
+
+                    <div class="space-y-8">
+                        <!-- Example Thought Post 1 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-accent">
+                            <h3 class="text-xl font-normal text-text-dark mb-2">Reflecting on Structured Finance in a Low-Rate Environment</h3>
+                            <p class="text-sm text-gray-500 mb-3">Published: May 2025</p>
+                            <p class="text-gray-700 font-light">
+                                [Start of the essay content...] The complexity of CLOs and securitized products often hides the elegant mathematical structures beneath. In the current market cycle, the challenge lies not just in modeling defaults, but in stress-testing the capital stack against systemic liquidity shifts. This requires moving beyond traditional econometric models...
+                            </p>
+                            <a href="#" class="text-accent text-sm mt-2 block hover:underline">Read full post...</a>
+                        </div>
+                        
+                        <!-- Example Thought Post 2 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-accent">
+                            <h3 class="text-xl font-normal text-text-dark mb-2">The Musician's Discipline vs. The Analyst's Routine</h3>
+                            <p class="text-sm text-gray-500 mb-3">Published: April 2025</p>
+                            <p class="text-gray-700 font-light">
+                                [Start of the essay content...] There's a surprising overlap between mastering a complex guitar chord progression and building a Python script for portfolio optimization. Both require repetition, patience, and a deep understanding of the underlying theory. I explore how creative discipline feeds back into my professional life...
+                            </p>
+                            <a href="#" class="text-accent text-sm mt-2 block hover:underline">Read full post...</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- 7. UPSC CASE STUDY PAGE (Now the last section) -->
+            <div data-page-content="upsc" class="content-page hidden">
+                <section class="mb-12 p-8 bg-surface rounded-xl card-shadow">
+                    <h2 class="section-heading text-3xl font-light text-text-dark">
+                        UPSC Case Study: Discipline, Pressure, and Strategy
+                    </h2>
+                    <div class="space-y-4 text-gray-700 font-light text-lg leading-relaxed">
+                        <p>
+                            The Civil Services Examination (UPSC) in India stands as one of the world's most competitive academic challenges, with a success rate of less than 0.2%. Achieving a rank of **~1,500 out of 600,000+ candidates** is a testament to sustained discipline and high-stakes performance.
+                        </p>
+                        <p>
+                            This experience developed core competencies directly applicable to high finance:
+                        </p>
+                        <ul class="list-disc list-inside space-y-2 ml-4">
+                            <li>**Analytical Rigor:** Mastering vast, complex subjects and synthesizing them under extreme time constraints.</li>
+                            <li>**Pressure Handling:** Maintaining performance and strategic focus over a multi-year examination cycle.</li>
+                            <li>**Structured Problem Solving:** Developing and executing long-term study plans, analogous to building complex financial models or market strategies.</li>
+                        </ul>
+                        <p>
+                            The success in this high-pressure environment underscores a capacity for **deep commitment and strategic execution**, qualities that drive performance in fast-paced financial markets.
+                        </p>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript for Page Navigation and Sub-pages -->
+    <script>
+        const contentPages = document.querySelectorAll('.content-page');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function showPage(pageId) {
+            // Hide all main pages
+            contentPages.forEach(page => {
+                page.classList.add('hidden');
+            });
+            
+            // Show the selected main page
+            const selectedPage = document.querySelector(`[data-page-content="${pageId}"]`);
+            if (selectedPage) {
+                selectedPage.classList.remove('hidden');
+                // Scroll to top of the content area
+                selectedPage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+                // SPECIAL HANDLER for Books page: always show the list view first
+                if (pageId === 'books') {
+                    showBookDetail('list');
+                }
+            }
+        }
+
+        function setActiveLink(clickedLink) {
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+            clickedLink.classList.add('active');
+        }
+
+        // Deep Linking Function for Books
+        function showBookDetail(bookId) {
+            const listView = document.getElementById('book-list-view');
+            const detailView = document.getElementById(`book-${bookId}-view`);
+
+            if (bookId === 'list') {
+                // Show list, hide all details
+                document.querySelectorAll('.book-view-section').forEach(section => section.classList.add('hidden'));
+                listView.classList.remove('hidden');
+            } else if (detailView) {
+                // Show detail, hide list
+                document.querySelectorAll('.book-view-section').forEach(section => section.classList.add('hidden'));
+                detailView.classList.remove('hidden');
+            }
+        }
+
+        // Add click listener to navigation links
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const pageId = this.getAttribute('data-page');
+                showPage(pageId);
+                setActiveLink(this);
+
+                // Update URL hash for sharing/bookmarking
+                window.history.pushState(null, '', `#${pageId}`);
+            });
+        });
+
+        // Handle initial load based on URL hash or default to 'home'
+        window.addEventListener('load', () => {
+            const initialPage = window.location.hash.substring(1) || 'home';
+            showPage(initialPage);
+            
+            // Set the active link on load
+            const initialLink = document.querySelector(`[data-page="${initialPage}"]`);
+            if (initialLink) {
+                setActiveLink(initialLink);
+            }
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 p-6 text-center text-gray-500">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <p class="order-2 md:order-1 mt-4 md:mt-0">&copy; 2025 AKASH GUPTA. All rights reserved.</p>
+            
+            <div class="flex items-center space-x-4 order-1 md:order-2">
+                <a href="mailto:guptabakash@gmail.com" class="text-accent hover:underline">Email</a> 
+                <span class="text-gray-400">|</span>
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank" class="text-accent hover:underline">LinkedIn</a> 
+                <span class="text-gray-400">|</span>
+                <!-- CV Download Link in Footer -->
+                <a href="[LINK_TO_YOUR_CV_PDF]" target="_blank" class="text-accent hover:underline font-normal">
+                    Download CV
+                </a>
+            </div>
+        </div>
+        <p class="text-xs mt-4 text-gray-400">
+            Contact: +1 (929) 562-6331
+        </p>
+    </footer>
+
+</body>
+</html>
